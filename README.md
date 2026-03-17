@@ -1,3 +1,5 @@
+Final Project for Embedded Systems Course.
+
 # STM32 I2C LCD 1602 Project
 
 This is a PlatformIO port of the STM32 I2C LCD 1602 project.
